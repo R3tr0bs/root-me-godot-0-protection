@@ -1,0 +1,10 @@
+GDRE Tools v1.0.0
+Pop!_OS 22.04 LTS, Mesa Intel(R) UHD Graphics 620 (KBL GT2), opengl3
+Opening file: ~/Desktop/research/godot/0_protection.exe
+Guessing bytecode revision from engine version: 3.2.0 (rev 0x5565f55)
+Loaded 5 imported files
+Detected Engine Version: 3.2.0
+Detected Bytecode Revision: 3.2.0-stable (5565f55)
+Verified 27 files, no errors detected!
+Extracted 27 files, no errors detected!
+WARNING: Conversion for Resource of type PackedScene and format 3.x PackedScene not implemented for res://.import/skull.glb-da4df2d80c6d5fae2b1ac89c1b79d829.scn
